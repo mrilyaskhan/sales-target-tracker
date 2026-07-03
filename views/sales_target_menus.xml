@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_sales_target" name="Sales Targets"
+              parent="sale.sale_menu_root"
+              action="action_sales_target"
+              sequence="60"/>
+</odoo>
